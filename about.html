@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About Kevin Chi</title>
+<meta name="description" content="Behavioral scientist and writer studying how everyday experiences and culture shape how we think, feel, and connect. Stanford PhD.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;1,400&family=Libre+Caslon+Display&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="index.html">Kevin Chi, PhD</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="row lead">
+    <div>
+      <h1>About</h1>
+      <img src="images/about.jpg" alt="Portrait of Dr. Kevin Chi">
+    </div>
+    <div>
+      <p>I’m a behavioral scientist, writer, and speaker. I’ve always thought a lot about what it means to be human, and what it means to live a meaningful and happy life.</p>
+      <p>I was born in Los Angeles and grew up in Vancouver, and I recently spent seven months traveling solo through almost 20 countries. When I’m not working, I’m usually playing volleyball, writing poetry, or trying a new coffee shop.</p>
+      <p>I have a PhD in Psychology from Stanford. I’ve led research at Google, worked with Fortune 500 companies through Jump Associates, and regularly speak to academic, industry, and public audiences. My work has been published in <em>Nature Aging</em> and featured in TIME.</p>
+    </div>
+  </section>
+  <section class="questions">
+    <h2>What I keep coming back to</h2>
+    <div>
+      <p>How do we find meaning and connection when the world feels uncertain?</p>
+      <p>How is AI changing the way we relate to each other?</p>
+      <p>How do people reinvent themselves and grow?</p>
+      <p>How do the cultures we live in shape who we become?</p>
+    </div>
+  </section>
+  <section class="row">
+    <h2>Speaker bio</h2>
+    <div>
+      <div id="bio">
+      <p>Dr. Kevin Chi is a behavioral scientist, writer, and speaker who studies relationships, meaning, and well-being, and how they evolve across our lives and as the world shifts. His work explores how everyday experiences and culture shape how we think, feel, and connect. He holds a PhD from Stanford, has led research at Google and Jump Associates, and his work has been published in <em>Nature Aging</em> and featured in TIME.</p>
+      </div>
+      <button id="copy" type="button">Copy bio</button>
+    </div>
+  </section>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', async e => {
+  const b = e.currentTarget;
+  try { await navigator.clipboard.writeText(document.getElementById('bio').innerText.trim()); b.textContent = 'Copied'; }
+  catch { b.textContent = 'Select the text to copy it'; }
+  setTimeout(() => b.textContent = 'Copy bio', 2500);
+});
+</script>
+<footer id="contact">
+  <a href="mailto:kevinchi@alumni.stanford.edu">kevinchi@alumni.stanford.edu</a>
+  <a href="https://www.linkedin.com/in/kchi">LinkedIn</a>
+  <span>© 2026 Kevin Chi</span>
+</footer>
+</body>
+</html>
